@@ -1,4 +1,6 @@
 import { FadeIn } from "@/components/fade-in";
+import Image from "next/image";
+import rkLogo from "@/public/rk-logo.png";
 
 const navigation = ["About", "Projects", "Skills", "Style", "GitHub", "Contact"];
 
@@ -52,7 +54,9 @@ export default function Home() {
   return (
     <>
       <header className="site-header">
-        <a href="#top" className="logo" aria-label="ページ上部へ">R<span>.</span></a>
+        <a href="#top" className="logo" aria-label="ページ上部へ">
+          <Image src={rkLogo} alt="" priority sizes="40px" />
+        </a>
         <nav aria-label="メインナビゲーション">
           <ul>{navigation.map((item) => <li key={item}><a href={`#${item.toLowerCase()}`}>{item}</a></li>)}</ul>
         </nav>
@@ -61,6 +65,9 @@ export default function Home() {
       <main id="top">
         <section className="hero" aria-labelledby="hero-title">
           <div className="hero-grid" aria-hidden="true" />
+          <div className="hero-mark" aria-hidden="true">
+            <Image src={rkLogo} alt="" priority sizes="(max-width: 760px) 52vw, 34vw" />
+          </div>
           <div className="eyebrow"><span />Software Engineer / Tool Developer</div>
           <h1 id="hero-title">面倒な業務を、<br /><em>シンプルなツール</em>に。</h1>
           <p className="hero-en">Turning complex workflows into simple tools.</p>
