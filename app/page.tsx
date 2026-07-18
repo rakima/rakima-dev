@@ -7,6 +7,14 @@ const navigation = ["About", "Projects", "Skills", "Style", "GitHub", "Contact"]
 const projects = [
   {
     number: "01",
+    title: "compare_tool",
+    label: "Desktop / File Comparison",
+    description: "ExcelやCSVファイルの差分をGUIで確認し、結果をExcelレポートとして出力するデスクトップツール。セル値・数式・行やシートの追加／削除を比較し、色付けや対象セルへのリンクによって、変更内容を後から追いやすい形で残せます。CSVでは文字コード・区切り文字の自動判定、空行無視、読み込み設定の保存にも対応しています。",
+    tech: ["Python", "Tkinter", "openpyxl", "pytest", "Ruff", "mypy", "GitHub Actions", "PyInstaller"],
+    links: [["View repository", "https://github.com/rakima/compare_tool"]],
+  },
+  {
+    number: "02",
     title: "Edit JSON Tool",
     label: "Desktop → Web",
     description: "マウス操作を中心に、JSONを直感的に編集するためのツール。同じコンセプトをPython / Tkinterのデスクトップアプリから、Next.jsによるWebアプリへ展開しました。利用環境を広げながら、操作の分かりやすさを保つことを重視しています。",
@@ -17,7 +25,7 @@ const projects = [
     ],
   },
   {
-    number: "02",
+    number: "03",
     title: "Macro Tool",
     label: "GUI Automation",
     description: "画面上の状態を画像から判定し、条件に応じてマウス操作を実行するGUI自動操作ツール。用途に合わせた操作フローを定義し、繰り返し作業を自動実行できるようにしています。",
@@ -25,7 +33,7 @@ const projects = [
     links: [["View repository", "https://github.com/rakima/macro_tool"]],
   },
   {
-    number: "03",
+    number: "04",
     title: "Excel Data Validation Tool",
     label: "Private Project",
     description: "複数のExcelファイルをドラッグ＆ドロップで読み込み、社員番号・年月・業務データなどを基準に整合性を確認する業務支援ツール。曖昧だった要件を整理・仕様化し、日々の作業で使えるGUIとして実装しました。",
